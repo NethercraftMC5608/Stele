@@ -26,7 +26,7 @@ Stele targets **the Apple Silicon software path**, aiming to support macOS beyon
 
 **Current status**
 
-Stele **reaches the macOS desktop in QEMU, with full Metal support.**.
+Stele **reaches the macOS desktop in QEMU, with full Metal support.**
 
 Current reported performance is approximately **37.8% of native performance in testing**. Further translator and runtime optimizations are intended to improve that figure; results depend on the workload and test configuration.
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/514adbc5-c2e1-4ebb-adef-8428a2f5397a" />
